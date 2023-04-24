@@ -1,6 +1,6 @@
 Anatomy guide for 3D/ 2D artists.
 
-Note that this anatomy is only a foundation, and an anatomy board (in PureRef) of real and drawn naked bodies, is definitely needed.
+Note that this anatomy is only a foundation, and an anatomy board (in PureRef) of real and drawn naked bodies is definitely needed.
 
 # Table of Contents
 

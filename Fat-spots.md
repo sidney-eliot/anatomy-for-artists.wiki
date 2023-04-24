@@ -26,11 +26,11 @@ The full list of female **fat regions** are as follows:
 - [Pelvic Region](#Pelvic-Region-)
      - [Love Handles](#Love-Handles)
      - [Buttocks/ Outer Thigh](#Buttocks-Outer-Thigh)
-     - [Inner thigh](#Inner-Thigh)
+     - [Inner Ihigh](#Inner-Thigh)
      - [Pubic](#Pubic)
 - [Leg](#Leg-)
      - [Knee](#Knee)
-     - [Behind knee](#Behind-Knee)
+     - [Behind Knee](#Behind-Knee)
 
 <img src="https://i.imgur.com/Zr60let.jpg" width="600">
 

@@ -4,7 +4,7 @@
 
 ### Resources 📄
 - [**Anatomy Resources**](anatomy-resources)
-- [**Glossary**](technical-terms)
+- [**Glossary**](glossary)
 
 ### Bones 🦴💀
 - [**Skeleton**](skeleton)

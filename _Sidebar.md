@@ -2,16 +2,15 @@
 - [**Home**](home)
 - [**3D Artist's Handbook**](https://github.com/Epicrex/3DArtistsHandbook/wiki) ->
 
-### General
+### Resources 📄
 - [**Anatomy Resources**](anatomy-resources)
-- [**Glossary** 📄](technical-terms)
+- [**Glossary**](technical-terms)
 
+### Bones 🦴💀
+- [**Skeleton**](skeleton)
 
 ### Head
 - [**Head** 👩🏽](head)
-
-### Bones
-- [**Skeleton** 🦴💀](skeleton)
 
 ### Muscles
 - [**Upper Body Muscles**](upper-body-muscles)
@@ -19,8 +18,11 @@
 - [**Leg Muscles**](leg-muscles)
 - [**⚠ Hands and Feet**](hands-and-feet)
 
-### Other
+### Skin, Fat, Veins
 - [**Fat Regions**](fat-regions)
 - [**Skindentation**](skindentation)
 - [**⚠ Veins**](veins)
 - [**⚠ Skin Color**](skin-color)
+
+### Other
+- Proportions/ Body Types _(to be added)_

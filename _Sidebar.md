@@ -20,7 +20,7 @@
 - [**⚠ Hands and Feet**](hands-and-feet)
 
 ### Other
-- [**Fat Spots**](fat-spots)
+- [**Fat Regions**](fat-regions)
 - [**Skindentation**](skindentation)
 - [**⚠ Veins**](veins)
 - [**⚠ Skin Color**](skin-color)

@@ -5,11 +5,11 @@ Note that this anatomy is only a foundation, and an anatomy board of real and dr
 # Table of Contents
 
 - Muscles
-- Fat regions
+- Fat Regions
 - Bones
-- Skin Color
-- Veins
-- Proportions/ Body types
+- Skin Color (to be added)
+- Veins (to be finished)
+- Proportions/ Body Types (to be added)
 - Resources
 - Glossary
 

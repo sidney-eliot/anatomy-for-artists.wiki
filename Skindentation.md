@@ -18,4 +18,4 @@ Skindentations can occur on any skin-covered area of the body, but some factors 
 - Upper torso (due to the rib cage)
 tend to exhibit little to no skin indentation.
 
-Conversely, areas with deeper bones, such as the thighs, belly and upper arms are more prone to skindentations. The amount of body fat also plays a big role; the more fat a person has, the more skindentation is possible. This is why the thighs are the most common area for skindentations to occur, as they have deep bones and a large amount of fat.
+Conversely, areas with deeper bones, such as the thighs, belly and upper arms are more prone to skindentations. The amount of body fat also plays a big role; the more fat a person has, the more skindentation is possible. This is why thighs are the most common area for skindentations to occur at, as they have deep bones and a large amount of fat.

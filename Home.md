@@ -11,6 +11,9 @@ Note that this anatomy is only a foundation, and an anatomy board (in PureRef) o
 ### Bones 🦴💀
 - [**Skeleton**](skeleton)
 
+### Head
+- [**Head** 👩🏽](head)
+
 ### Muscles
 - [**Upper Body Muscles**](upper-body-muscles)
 - [**Arm Muscles**](arm-muscles)

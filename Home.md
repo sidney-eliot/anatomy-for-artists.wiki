@@ -6,7 +6,7 @@ Note that this anatomy is only a foundation, and an anatomy board (in PureRef) o
 
 ### Resources 📄
 - [**Anatomy Resources**](anatomy-resources)
-- [**Glossary**](technical-terms)
+- [**Glossary**](glossary)
 
 ### Bones 🦴💀
 - [**Skeleton**](skeleton)

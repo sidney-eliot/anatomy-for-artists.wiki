@@ -1,7 +1,7 @@
 # Table of Contents
-- [Properly Making Use of Fat Regions](#Properly-Making-Use-Of-Fat-Regions-)
-- [About the Fat Regions](#About-The-Fat-Regions-)
-- [Fat Regions](#Fat-Regions-)
+- [Properly Making Use of Fat Regions](#properly-making-use-of-fat-regions-)
+- [About the Fat Regions](#about-the-fat-regions-)
+- [Fat Regions](#fat-regions-)
 
 
 # Properly Making Use of Fat Regions [^](#table-of-contents)

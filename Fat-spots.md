@@ -1,18 +1,31 @@
 # Table of Contents
-- [About the Fat Regions](#About-The-Fat-Regions-)
 - [Properly Making Use of Fat Regions](#Properly-Making-Use-Of-Fat-Regions-)
+- [About the Fat Regions](#About-The-Fat-Regions-)
 - [Fat Regions](#Fat-Regions-)
 
-# About the Fat Regions [^](#table-of-contents)
-The female an male have quite different fat regions. Generally characters with more muscles will have less fat, however even strong females will still have allot of fat comparatively to males who can almost entirely burn fat. This partially has to do with, that female bodies try to prepare for child bearing. 
 
-The female **fat regions** are as follows:
+# Properly Making Use of Fat Regions [^](#table-of-contents)
+Clothing, rope/ chains and other things that interact with the body will act differently when touching muscly, bony or normal areas vs areas rich in fat.
+
+More on that in the [skindentation](Skindentation) section.
+
+# About the Fat Regions [^](#table-of-contents)
+The location and depth of fat regions are quite different between the male and female body. Generally people with more muscles will have less fat, however even strong females will still have allot of fat comparatively to males who can almost entirely burn their fat. The main reason for this is that the female body tries to prepare for child bearing. For reference, according to [the American Council on Exercise](https://www.acefitness.org/education-and-resources/lifestyle/tools-calculators/percent-body-fat-calculator/) to function normally females need at least 10% body fat, where as males only need 2%. This required amount of fat is also referred to as Essential Fat.
+
+There are two types of fat regions `Subcutaneous Fat` and `Visceral Fat`. Of which only `Subcutaneous Fat` is of importance for artists, this type of fat region is located just beneath the skin and sits on the muscles. `Visceral Fat` regions surround internal organs and are thus not important.
+
+The mayor female fat regions are:
+- Hips (~30%-40%)
+- Buttocks (~20%-25%)
+- Breasts (~4%-8%)
+
+The full list of female **fat regions** are as follows:
 
 - [Breasts](#Breasts-)
 - [Abdominal](#Abdominal-)
 - [Pelvic Region](#Pelvic-Region-)
      - [Love Handles](#Love-Handles)
-     - [But/ Outer Thigh](#But-Outer-Thigh)
+     - [Buttocks/ Outer Thigh](#Buttocks-Outer-Thigh)
      - [Inner thigh](#Inner-Thigh)
      - [Pubic](#Pubic)
 - [Leg](#Leg-)
@@ -35,12 +48,8 @@ The female **fat regions** are as follows:
 
 </details>
 
-_I'll only cover the female fat regions for now, male fat regions are quite different._
+_I'll only cover the female fat regions for now._
 
-# Properly Making Use of Fat Regions [^](#table-of-contents)
-Clothing, rope/ chains and other things that interact with the body will act differently when touching muscly, bony or normal areas vs areas rich in fat.
-
-More on that in the [skindentation](Skindentation) section.
 
 # Fat Regions [^](#table-of-contents)
 ## Breasts [^](#About-The-Fat-Regions-)
@@ -70,7 +79,7 @@ Starts under belly button, lowest square of six pack
 Gives illusion of higher hips because the waistline starts earlier
 - Flank fat pad
 
-### But/ Outer Thigh
+### Buttocks/ Outer Thigh
 - Lateral Gluteal fat pad
 - Posterior Gluteal fat pad
 - Inferior Gluteal fat pad

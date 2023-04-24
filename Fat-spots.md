@@ -35,7 +35,7 @@ The female **fat regions** are as follows:
 
 </details>
 
-_I'll only cover the female fat regions for now._
+_I'll only cover the female fat regions for now, male fat regions are quite different._
 
 # Properly Making Use of Fat Regions [^](#table-of-contents)
 Clothing, rope/ chains and other things that interact with the body will act differently when touching muscly, bony or normal areas vs areas rich in fat.

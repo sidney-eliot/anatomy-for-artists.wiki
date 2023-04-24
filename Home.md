@@ -7,9 +7,9 @@ Note that this anatomy is only a foundation, and an anatomy board of real and dr
 - Muscles
 - Fat Regions
 - Bones
-- Skin Color (to be added)
-- Veins (to be finished)
-- Proportions/ Body Types (to be added)
+- Skin Color _(to be added)_
+- Veins _(to be finished)_
+- Proportions/ Body Types _(to be added)_
 - Resources
 - Glossary
 

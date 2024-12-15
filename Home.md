@@ -31,4 +31,4 @@ _I'm working on completely overhauling the anatomy for artists handbook, to make
 ### Other
 - Proportions/ Body Types _(to be added)_
 
-<br> -> Or go back to the overarching [3DArtistsHandbook](https://github.com/Epicrex/3DArtistsHandbook/wiki) wiki
+<br> -> Or go back to the overarching [3DArtistsHandbook](https://github.com/sidney-eliot/3d-artists-handbook)
